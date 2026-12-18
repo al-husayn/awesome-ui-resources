@@ -36,6 +36,7 @@ Modern UI component libraries and kits for building beautiful interfaces.
 | Preview | Name | Description | Link |
 | :--- | :--- | :--- | :--- |
 | <img src="images/aceternity-ui.png" width="120" alt="Aceternity UI"/> | **Aceternity UI** | Beautiful, modern UI templates and components | [Visit](https://ui.aceternity.com/) |
+| <img src="images/gelatin-ui.png" width="120" alt="Gelatin UI component library homepage"/> | **Gelatin UI** | React components and blocks with live previews and shadcn installation | [Visit](https://gelatinui.com/) |
 | <img src="images/21st-dev.png" width="120" alt="21st UI"/> | **21st UI** | Elegant components with a minimal aesthetic | [Visit](https://21st.dev/) |
 | <img src="images/starwind-ui.png" width="120" alt="Starwind UI"/> | **Starwind UI** | UI templates and kits for modern interfaces | [Visit](https://starwind.dev/) |
 | <img src="images/smooth-ui.png" width="120" alt="Smooth UI"/> | **Smooth UI** | Clean, React-based UI components | [Visit](https://www.smoothui.dev/) |
