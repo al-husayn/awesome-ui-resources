@@ -170,6 +170,7 @@ Tools for creating beautiful color palettes and styling systems.
 | <img src="images/shdcn-themes.png" width="120" alt="ShadcnThemes"/> | **ShadcnThemes** | Randomise and tailor shadcn themes | [Visit](https://shadcnthemes.vercel.app/) |
 | <img src="images/tweakcn.png" width="120" alt="Tweakcn"/> | **Tweakcn** | Theme and style tools for shadcn/ui | [Visit](https://tweakcn.com/) |
 | <img src="images/sweep.png" width="120" alt="SWEEP"/> | **SWEEP** | A tool to craft and customize mesmerizing gradient backgrounds with full color control. | [Visit](https://sweep.jolyui.dev/) |
+| <img src="images/pik.png" width="120" alt="Pik"/> | **Pik** | Mac menu bar color picker that turns any area of the screen into a palette and copies colors in 28 code formats, from CSS to SwiftUI. Paid after a 15-day trial. | [Visit](https://actnow.dev/pik) |
 
 ---
 
