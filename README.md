@@ -289,6 +289,7 @@ UI tools and components enhanced with artificial intelligence.
 | <img src="images/elevenlabs.png" width="120" alt="ElevenLabs UI"/> | **ElevenLabs UI** | Open-source component library for building voice and conversational AI agents, featuring audio visualizers and chat interfaces. | [Visit](https://ui.elevenlabs.io/) |
 | <img src="images/typeUI.png" width="120" alt="TypeUI"/> | **TypeUI** | An open-source CLI and registry that gives AI agents (Cursor, Claude Code, Codex) a structured design system to follow. | [Visit](https://www.typeui.sh/) |
 | <img src="images/blocks.png" width="120" alt="Blocks"/> | **Blocks** | AI tool that generates website blocks, pages, and entire sites from prompts. | [Visit](https://blocks.so/) |
+| <img src="images/silt.png" width="120" alt="Silt"/> | **Silt** | Mac app for designing directly on a running Next.js or Vite React app with local coding agents | [Visit](https://silt.app) |
 
 ---
 
